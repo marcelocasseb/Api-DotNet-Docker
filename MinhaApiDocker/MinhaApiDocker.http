@@ -1,0 +1,6 @@
+@MinhaApiDocker_HostAddress = http://localhost:5073
+
+GET {{MinhaApiDocker_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

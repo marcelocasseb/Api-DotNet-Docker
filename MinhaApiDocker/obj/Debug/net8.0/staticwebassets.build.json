@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "blAfXRgFhAAeRHIFp+hRFt/JuwQ0NjIfFej1QaXy6Zo=",
+  "Source": "MinhaApiDocker",
+  "BasePath": "_content/MinhaApiDocker",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
